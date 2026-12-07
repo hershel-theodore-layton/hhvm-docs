@@ -1,4 +1,4 @@
-FROM hersheltheodorelayton/hhvm-full:25.7.0
+FROM hersheltheodorelayton/hhvm-full:26.12.07
 WORKDIR /mnt/project
 COPY . .
 COPY .hhconfig /etc/hh.conf
